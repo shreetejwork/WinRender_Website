@@ -20,7 +20,11 @@ img { max-width: 100%; display: block; }
 .header-scrolled { height: 72px; border-color: var(--line); box-shadow: 0 8px 30px rgba(20,33,61,.06); backdrop-filter: blur(12px); }
 .header-inner { height: 100%; display: flex; align-items: center; gap: 28px; }
 .brand { margin-right: auto; display: flex; align-items: center; }
+.brand-logo { position: relative; display: block; width: 310px; height: 58px; flex: 0 0 auto; }
 .brand img { width: 310px; height: 58px; object-fit: contain; object-position: left center; }
+.brand-tagline { position: absolute; top: 80%; left: 22.35%; color: #74767A; font-size: 9px; font-weight: 600; line-height: 1; white-space: nowrap; }
+.brand-tagline span { color: #E83E80; }
+.header-scrolled .brand-logo { width: 290px; height: 52px; }
 .header-scrolled .brand img { width: 290px; height: 52px; }
 .desktop-nav { display: flex; align-items: center; gap: 4px; }
 .nav-link { height: 72px; display: flex; align-items: center; gap: 5px; padding: 0 13px; color: #344054; font-size: 14px; font-weight: 650; position: relative; }
@@ -208,6 +212,7 @@ img { max-width: 100%; display: block; }
 @media (max-width: 760px) {
   .container { width: min(100% - 32px, 1180px); }
   .header, .header-scrolled { height: 68px; }
+  .brand-logo, .header-scrolled .brand-logo { width: 238px; height: 48px; }
   .brand img, .header-scrolled .brand img { width: 238px; height: 48px; }
   .hero { min-height: auto; padding-top: 68px; }
   .hero-grid { min-height: 650px; grid-template-columns: 1fr; align-content: start; padding-top: 58px; }

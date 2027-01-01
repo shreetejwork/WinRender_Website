@@ -49,7 +49,15 @@ export default function Layout() {
       <header className={`header ${scrolled ? "header-scrolled" : ""}`}>
         <div className="container header-inner">
           <Link to="/" className="brand" aria-label="WinRender Systems home">
-            <img src="/assets/winrender-logo.png" alt="WinRender Systems LLP" />
+            <span className="brand-logo">
+              <img
+                src="/assets/winrender-logo.png"
+                alt="WinRender Systems LLP"
+              />
+              <span className="brand-tagline">
+                Excellence in <span>Metal Detection</span> Technology
+              </span>
+            </span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
             {nav.map((item) =>

@@ -950,6 +950,9 @@ img {
   margin: 0;
 }
 .download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
   max-width: 900px;
 }
 .download-card {
@@ -1500,6 +1503,9 @@ img {
   }
   .download-card {
     grid-template-columns: 54px 1fr 48px;
+  }
+  .download-grid {
+    grid-template-columns: 1fr;
   }
   .download-icon {
     width: 54px;

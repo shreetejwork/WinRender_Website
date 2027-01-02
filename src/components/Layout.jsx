@@ -23,7 +23,7 @@ const nav = [
       ["CLx Metal Detector", "/products/clx"],
     ],
   },
-  // { label: "Downloads", to: "/downloads" },
+  { label: "Downloads", to: "/downloads" },
   { label: "Contact", to: "/contact" },
 ];
 
@@ -130,7 +130,7 @@ export default function Layout() {
           <div>
             <h4>Company</h4>
             <Link to="/about">About us</Link>
-            {/* <Link to="/downloads">Downloads</Link> */}
+            <Link to="/downloads">Downloads</Link>
           </div>
           <div>
             <h4>Products</h4>

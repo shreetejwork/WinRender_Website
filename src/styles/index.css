@@ -714,7 +714,7 @@ img {
 }
 .split-grid {
   display: grid;
-  grid-template-columns: 42% 58%;
+  grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);
   gap: 70px;
   align-items: start;
 }
@@ -888,7 +888,7 @@ img {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 38% 62%;
+  grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
   gap: 60px;
 }
 .contact-details h2 {
@@ -939,6 +939,7 @@ img {
 .contact-details strong {
   line-height: 1.5;
   font-size: 14px;
+  overflow-wrap: anywhere;
 }
 .contact-form-card {
   border: 1px solid var(--line);
@@ -1142,6 +1143,12 @@ img {
   .hero-grid {
     grid-template-columns: 55% 45%;
   }
+  .split-grid {
+    gap: 36px;
+  }
+  .contact-grid {
+    gap: 32px;
+  }
   .hero-proof {
     max-width: 470px;
   }
@@ -1188,8 +1195,8 @@ img {
     padding-top: 58px;
   }
   .hero-copy h1 {
-    font-size: 46px;
-    letter-spacing: -2.5px;
+    font-size: clamp(34px, 11.5vw, 46px);
+    letter-spacing: -2px;
   }
   .hero-copy > p {
     font-size: 16px;
@@ -1287,8 +1294,8 @@ img {
     gap: 18px;
   }
   .page-hero h1 {
-    font-size: 44px;
-    letter-spacing: -2px;
+    font-size: clamp(34px, 11vw, 44px);
+    letter-spacing: -1.5px;
   }
   .page-hero-visual {
     height: 250px;
@@ -1322,6 +1329,10 @@ img {
     grid-template-columns: 1fr;
     gap: 36px;
   }
+  .contact-details h2 {
+    font-size: clamp(30px, 10vw, 38px);
+    letter-spacing: -1px;
+  }
   .check-list {
     grid-template-columns: 1fr;
   }
@@ -1347,5 +1358,41 @@ img {
     flex-direction: column;
     justify-content: center;
     gap: 6px;
+  }
+}
+@media (max-width: 360px) {
+  .trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .trust-grid span {
+    font-size: 10px;
+    letter-spacing: 0.6px;
+  }
+  .download-card {
+    grid-template-columns: 48px minmax(0, 1fr) 44px;
+    gap: 12px;
+    padding: 16px;
+  }
+  .download-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .download-button {
+    width: 44px;
+    height: 44px;
+  }
+  .header-inner {
+    gap: 12px;
+  }
+  .brand-logo,
+  .header-scrolled .brand-logo {
+    width: min(238px, calc(100vw - 92px));
+  }
+  .brand img,
+  .header-scrolled .brand img {
+    width: min(238px, calc(100vw - 92px));
+  }
+  .brand-tagline {
+    font-size: clamp(7px, 2.5vw, 10px);
   }
 }
